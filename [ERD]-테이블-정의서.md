@@ -1,5 +1,6 @@
 ## users
-- 유저 데이터가 있는 테이블
+- 테이블명 : users
+- 테이블 설명 : 유저 데이터가 있는 테이블
 
 key | value 타입 | Null 허용 | 설명
 -- | -- | -- | --
@@ -11,7 +12,9 @@ created_at | Timestamp | N | 생성일자
 
 
 ## groups
-- 그룹 데이터가 있는 테이블
+- 테이블명 : groups
+- 테이블 설명 : 그룹 데이터가 있는 테이블
+
 
 key | value 타입 | Null 허용 | 설명
 -- | -- | -- | --
@@ -25,7 +28,8 @@ created_at | Timestamp | N | 생성일자
 
 
 ## group_members
-- 그룹의 멤버 데이터가 있는 테이블
+- 테이블명 : group_members
+- 테이블 설명 : 그룹의 멤버 데이터가 있는 테이블
 
 key | value 타입 | Null 허용 | 설명
 -- | -- | -- | --
@@ -36,7 +40,8 @@ role | Text | N | 역할(owner / member)
 joined_at | Timestamp | N | 생성일자
 
 ## products
-- 상품 데이터가 있는 테이블
+- 테이블명 : products
+- 테이블 설명 : 상품 데이터가 있는 테이블
 
 key | value 타입 | Null 허용 | 설명
 -- | -- | -- | --
