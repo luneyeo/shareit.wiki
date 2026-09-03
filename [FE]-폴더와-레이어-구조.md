@@ -1,36 +1,43 @@
 ## 폴더 구조
 ```
 src/
-├── app/                          # 라우팅 · 페이지 진입점 (Next.js App Router)
-│   ├── (private)/                # 인증 필요 영역
-│   │   ├── (action)/             # 상세·생성·수정 등 액션 페이지
-│   │   └── (tab)/                # 탭 바 기반 메인 페이지
-│   ├── (public)/                 # 비인증
-│   │   ├── (auth)/auth/          # 로그인 · 인증
-│   │   └── (landing)/            # 랜딩
-│   └── api/auth/                 # Route Handler (인증)
+├── app/                # 라우팅 전용
+│   ├── (public)/           # 비로그인 접근
+│   │   ├── (auth)/             # 인증 (Kakao 로그인)
+│   │   └── (landing)/          # 랜딩
+│   ├── (private)/          # 로그인 필요
+│   │   ├── (tab)/              # 탭 네비게이션 (대시보드·마이페이지)
+│   │   └── (action)/           # 상세·폼 등 단일 액션 화면
+│   └── api/                # Route Handlers
 │
-├── views/                        # 페이지 단위 화면 조합
+├── views/              # 페이지 조합용 (features·shared를 조합해 한 페이지 구성)
 │   ├── auth/
 │   ├── landing/
-│   ├── dashboard/                # productuct-new
-│   └── mypage/                   # group-detail · group-list
+│   ├── dashboard/          # 목록·상세·상품 폼
+│   └── mypage/             # 그룹 목록·상세
 │
-├── features/                     # 도메인별 기능 단위
-│   ├── auth/                     
-│   ├── dashboard/                
-│   ├── landing/                  
-│   └── mypage/                   
+├── features/           # 도메인별 기능 단위 (ui·hooks·api·types)
+│   ├── auth/
+│   ├── landing/
+│   ├── dashboard/          # 그룹·상품 (product-detail, product-form)
+│   │   ├── ui/                 # 도메인 UI 컴포넌트
+│   │   ├── hooks/              # React Query 훅
+│   │   ├── api/
+│   │   └── types.ts
+│   └── mypage/             # group-list, group-detail
 │
-└── shared/                       # 전역 공통 자원
-    ├── ui/                       # button · form · feedback ...
-    ├── api/                      # auth · group · product (DB 함수)
-    ├── lib/supabase/             # 외부 클라이언트
-    ├── hooks/  utils/
-    ├── constants/
-    ├── providers/  store/
-    ├── styles/  types/
-    └── assets/                   # font · icons · logo · lottie
+└── shared/             # 공통 리소스
+    ├── ui/                 # 공통 컴포넌트 (button, dialog, dropdown 등)
+    ├── api/                # 도메인 API 함수 (group, product, auth)
+    ├── hooks/              # 공통 훅
+    ├── lib/                # 외부 라이브러리 래퍼 (supabase)
+    ├── store/              # 전역 상태 (Zustand)
+    ├── providers/          # 컨텍스트 프로바이더
+    ├── constants/          # 상수 (queryKey, category 등)
+    ├── utils/              # 유틸 함수
+    ├── styles/             # 전역 스타일
+    ├── types/              # 전역 타입
+    └── assets/             # 폰트·아이콘·로티
 ```
 
 ### 핵심 컨벤션
