@@ -1,7 +1,7 @@
 # 프로젝트 구조
 
 폴더 구성과 레이어 아키텍처를 설명하는 문서입니다.
-코드 작성 규칙은 [`코드 컨벤션`](./code-convention.md)를 참고하세요.
+코드 작성 규칙은 [`코드 컨벤션`](https://github.com/luneyeo/shareit/wiki/%5BFE%5D-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)를 참고하세요.
 
 ## 폴더 구조
 
