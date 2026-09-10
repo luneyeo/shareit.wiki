@@ -1,7 +1,6 @@
 # 데이터베이스 테이블 정의서
 
 Supabase(PostgreSQL) 기준. 실제 스키마는 `supabase/sql/`의 정책·트리거·뷰·RPC 정의를 근거로 정리했다.
-> RPC 선택한 이유 [RPC](https://github.com/luneyeo/shareit/wiki/%5BBE%5D-%ED%8A%B8%EB%A6%AC%EA%B1%B0-%EB%B0%A9%EC%8B%9D-vs-RPC-%EB%B0%A9%EC%8B%9D-%EC%A4%91-RPC%EB%A5%BC-%EC%84%A0%ED%83%9D%ED%95%9C-%EC%9D%B4%EC%9C%A0)
 
 ## 공통 규칙
 
