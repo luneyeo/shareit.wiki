@@ -40,6 +40,9 @@ groups (bigint)
   └─ 1:N ─ products.group_id         (ON DELETE CASCADE)
 ```
 
+<img width="709" height="625" alt="스크린샷 2026-12-23 16 07 22" src="https://github.com/user-attachments/assets/b0a301f5-a4e8-454f-843f-e072b3a45579" />
+
+
 ---
 
 ## users
